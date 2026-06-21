@@ -1,0 +1,70 @@
+# Healthcare Management System - Setup Guide
+
+Welcome to the Healthcare Management System! Follow these simple steps to get the full-stack application running on your local machine.
+
+---
+
+## Step 1: Install Dependencies
+You need to install the Node.js packages for both the backend and frontend.
+
+Open two separate terminal windows.
+1. In the first terminal, navigate to the backend folder:
+   `cd backend`
+   `npm install`
+
+2. In the second terminal, navigate to the frontend folder:
+   `cd frontend`
+   `npm install`
+
+---
+
+## Step 2: Setup Environment Variables (.env files)
+
+You need to create two `.env` files—one for the backend, and one for the frontend.
+
+### Backend `.env`
+Create a file named `.env` inside the `backend/` folder and paste the following:
+
+```env
+PORT=5000
+MONGO_URI=mongodb://localhost:27017/healthcare
+JWT_SECRET=super_secret_healthcare_key_2026
+JWT_EXPIRES_IN=30d
+NODE_ENV=development
+```
+*Note: Make sure you have MongoDB installed and running on your local machine (`localhost:27017`).*
+
+### Frontend `.env`
+Create a file named `.env` inside the `frontend/` folder and paste the following:
+
+```env
+VITE_API_BASE_URL=http://localhost:5000/api
+```
+
+---
+
+## Step 3: Create the Initial Admin Login
+Before you start the app, you need an Admin account so you can log into the dashboard! 
+
+We have provided a convenient setup script. In your backend terminal, simply run:
+`node seed.js`
+
+If successful, it will automatically create your Admin account with the following credentials:
+- **Email:** `admin@healthcare.com`
+- **Password:** `adminpassword123`
+
+---
+
+## Step 4: Start the Application
+
+You are ready to go! Start both the backend and frontend servers.
+
+1. In your backend terminal, run:
+   `npm run dev`
+   *(You should see "Server running on port 5000" and "MongoDB Connected")*
+
+2. In your frontend terminal, run:
+   `npm run dev`
+
+Open your browser and navigate to `http://localhost:5173/`. 
+Log in using the Admin credentials you generated in Step 3!

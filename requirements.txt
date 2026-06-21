@@ -1,0 +1,39 @@
+# Healthcare Management System - Project Requirements
+# Note: This is a Node.js project, so dependencies are installed via package.json using npm.
+# This file is provided for documentation purposes.
+
+[System Requirements]
+Node.js (v16.x or higher)
+MongoDB (Local instance or MongoDB Atlas)
+npm (Node Package Manager)
+
+[Backend Dependencies]
+express (Web framework)
+mongoose (MongoDB object modeling)
+bcrypt (Password hashing)
+jsonwebtoken (JWT authentication)
+cors (Cross-Origin Resource Sharing)
+dotenv (Environment variables management)
+
+[Backend Dev-Dependencies]
+nodemon (Auto-reloading server during development)
+
+[Frontend Dependencies]
+react (UI Library)
+react-dom
+react-router-dom (Routing)
+axios (HTTP client for API requests)
+tailwindcss (Utility-first CSS framework)
+postcss (Tool for transforming CSS with JavaScript)
+autoprefixer (PostCSS plugin to parse CSS and add vendor prefixes)
+chart.js (Charting library)
+react-chartjs-2 (React wrapper for Chart.js)
+react-icons (Icon library)
+
+[Frontend Dev-Dependencies]
+vite (Next Generation Frontend Tooling)
+@vitejs/plugin-react
+
+[To Install All Dependencies]
+Backend: cd backend && npm install
+Frontend: cd frontend && npm install
